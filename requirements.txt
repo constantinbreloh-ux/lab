@@ -7,3 +7,5 @@ matplotlib
 numba
 yfinance
 ipykernel
+nbformat
+mdutils
