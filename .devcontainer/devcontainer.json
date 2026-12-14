@@ -1,0 +1,11 @@
+{
+  "name": "quant-lab",
+  // Standard-Image von Codespaces: zählt nicht gegen dein Speicher-Kontingent
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "postCreateCommand": "pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install -r requirements.txt && python check.py",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"]
+    }
+  }
+}

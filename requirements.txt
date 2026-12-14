@@ -1,0 +1,9 @@
+numpy
+pandas>=3
+pyarrow
+polars
+scikit-learn
+matplotlib
+numba
+yfinance
+ipykernel
